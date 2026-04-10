@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Add Lucide icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="login-container">
+        <img src="https://via.placeholder.com/100x100?text=Restaurant+Logo" alt="Restaurant Logo" class="logo">
+        <h1>Restaurant Management System</h1>
+        
+        <div class="login-type">
+            <button class="active" id="user-login-btn">User Login</button>
+            <button id="admin-login-btn">Admin Login</button>
+        </div>
+        
+        <!-- User Login Form -->
+    <div id="user-login-form" class="login-form active">
+        <form id="user-form">
+            <div class="form-group">
+                <label for="user-username">Username</label>
+                <input type="text" name="username" id="user-username" placeholder="Enter your username" required>
+            </div>
+            <div class="form-group">
+                <label for="user-password">Password</label>
+                <div class="password-input-container">
+                    <input type="password" name="password" id="user-password" placeholder="Enter your password" required>
+                    <span class="password-toggle">
+                        <i data-lucide="eye" class="eye-icon"></i>
+                    </span>
+                </div>
+            </div>
+            <div class="error-message" id="user-error"></div>
+            <button type="submit">Login as User</button>
+            <a href="#" class="forgot-password" id="user-forgot-password">Forgot Password?</a>
+        </form>
+        
+        <div class="signup-section">
+            <p>Don't have an account?</p>
+            <button id="show-user-signup">Create User Account</button>
+        </div>
+    </div>
+
+        
+        <!-- User Signup Form -->
+        <div id="user-signup-form" class="login-form">
+            <form id="user-register-form">
+                <h2>Create User Account</h2>
+                <div class="form-group">
+                    <label for="user-signup-name">Full Name</label>
+                    <input type="text" name="name" id="user-signup-name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="user-signup-email">Email</label>
+                    <input type="email" name="email" id="user-signup-email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="user-signup-password">Password</label>
+                    <div class="password-input-container">
+                        <input type="password" name="password" id="user-signup-password" placeholder="Create a password (min 6 chars)" required>
+                        <span class="password-toggle">
+                            <i data-lucide="eye" class="eye-icon"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="user-signup-confirm-password">Confirm Password</label>
+                    <div class="password-input-container">
+                        <input type="password" name="confirm_password" id="user-signup-confirm-password" placeholder="Confirm your password" required>
+                        <span class="password-toggle">
+                            <i data-lucide="eye" class="eye-icon"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="user-signup-role">Role</label>
+                    <select id="user-signup-role" name="role" class="form-control">
+                        <option value="customer">Customer</option>
+                        <option value="waiter">Waiter</option>
+                        <option value="chef">Chef</option>
+                        <option value="cashier">Cashier</option>
+                    </select>
+                </div>
+                <div class="error-message" id="user-signup-error"></div>
+                <button type="submit">Register as User</button>
+                <p class="login-link">Already have an account? <a href="#" id="back-to-user-login">Login</a></p>
+            </form>
+        </div>
+        
+        <!-- Admin Login Form -->
+        <div id="admin-login-form" class="login-form">
+            <form id="admin-form">
+                <div class="form-group">
+                    <label for="admin-email">Email</label>
+                    <input type="email" name="email" id="admin-email" placeholder="Enter admin email" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Password</label>
+                    <div class="password-input-container">
+                        <input type="password" name="password" id="admin-password" placeholder="Enter admin password" required>
+                        <span class="password-toggle">
+                            <i data-lucide="eye" class="eye-icon"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="error-message" id="admin-error"></div>
+                <button type="submit">Login as Admin</button>
+                <a href="#" class="forgot-password" id="admin-forgot-password">Forgot Password?</a>
+            </form>
+            
+            <div class="signup-section admin">
+                <p>Need admin access?</p>
+                <button id="show-admin-signup">Request Admin Account</button>
+            </div>
+        </div>
+        
+        <!-- Admin Signup Form -->
+        <div id="admin-signup-form" class="login-form">
+            <form id="admin-register-form">
+                <h2>Request Admin Access</h2>
+                <div class="form-group">
+                    <label for="admin-signup-name">Full Name</label>
+                    <input type="text" name="name" id="admin-signup-name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-signup-email">Official Email</label>
+                    <input type="email" name="email" id="admin-signup-email" placeholder="Enter your official email" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-signup-password">Password</label>
+                    <div class="password-input-container">
+                        <input type="password" name="password" id="admin-signup-password" placeholder="Create a password (min 8 chars)" required>
+                        <span class="password-toggle">
+                            <i data-lucide="eye" class="eye-icon"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="admin-signup-confirm-password">Confirm Password</label>
+                    <div class="password-input-container">
+                        <input type="password" name="confirm_password" id="admin-signup-confirm-password" placeholder="Confirm your password" required>
+                        <span class="password-toggle">
+                            <i data-lucide="eye" class="eye-icon"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="admin-signup-position">Position</label>
+                    <select id="admin-signup-position" name="position" class="form-control">
+                        <option value="manager">Manager</option>
+                        <option value="owner">Owner</option>
+                        <option value="supervisor">Supervisor</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="admin-signup-code">Authorization Code</label>
+                    <input type="password" name="auth_code" id="admin-signup-code" placeholder="Enter authorization code" required>
+                </div>
+                <div class="error-message" id="admin-signup-error"></div>
+                <button type="submit">Request Admin Access</button>
+                <p class="login-link">Already have an account? <a href="#" id="back-to-admin-login">Login</a></p>
+            </form>
+        </div>
+        
+        <!-- Password Reset Form -->
+        <div id="password-reset-form" class="login-form">
+            <form id="reset-form">
+                <h2>Reset Password</h2>
+                <div class="form-group">
+                    <label for="reset-email">Email</label>
+                    <input type="email" name="email" id="reset-email" placeholder="Enter your email" required>
+                </div>
+                <div class="error-message" id="reset-error"></div>
+                <div class="success-message" id="reset-success"></div>
+                <button type="submit">Send Reset Link</button>
+                <p class="login-link">Remember your password? <a href="#" id="back-to-login-from-reset">Login</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

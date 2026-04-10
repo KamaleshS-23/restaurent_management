@@ -1,0 +1,234 @@
+[
+    {
+      "category": "Starters",
+      "item": "Paneer Tikka",
+      "description": "Grilled cottage cheese cubes marinated in spices",
+      "price_inr": 250,
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950",
+      "diet": "veg"
+    },
+    {
+      "category": "Starters",
+      "item": "Chicken 65",
+      "description": "Spicy deep-fried chicken bites",
+      "price_inr": 280,
+      "image": "https://images.unsplash.com/photo-1626645738196-c2a7e87a7256",
+      "diet": "nonveg"
+    },
+    {
+      "category": "Starters",
+      "item": "Hara Bhara Kabab",
+      "description": "Spinach and green peas patties",
+      "price_inr": 220,
+      "image": "https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Starters",
+      "item": "Fish Fingers",
+      "description": "Crispy fried fish sticks",
+      "price_inr": 300,
+      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "nonveg"
+    },
+    {
+      "category": "Starters",
+      "item": "Spring Rolls",
+      "description": "Crispy rolls filled with veggies or meat",
+      "price_inr": 200,
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Starters",
+      "item": "Chicken Lollipop",
+      "description": "Drumettes fried with spicy coating",
+      "price_inr": 290,
+      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "nonveg"
+    },
+    {
+      "category": "Starters",
+      "item": "Veg Manchurian",
+      "description": "Fried veggie balls in tangy sauce",
+      "price_inr": 230,
+      "image": "https://images.unsplash.com/photo-1630918326546-3a53b0cc8265?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Starters",
+      "item": "Crispy Corn",
+      "description": "Deep-fried corn kernels with spices",
+      "price_inr": 210,
+      "image": "https://images.unsplash.com/photo-1572451470384-d7b9a0f43a3b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Starters",
+      "item": "Chilli Paneer",
+      "description": "Paneer tossed in spicy Indo-Chinese sauce",
+      "price_inr": 240,
+      "image": "https://images.unsplash.com/photo-1633347384820-62f5c6ee5e2a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Starters",
+      "item": "Mushroom Tikka",
+      "description": "Spicy grilled mushrooms",
+      "price_inr": 260,
+      "image": "https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Starters",
+      "item": "Tandoori Chicken",
+      "description": "Marinated chicken grilled in tandoor",
+      "price_inr": 320,
+      "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "nonveg"
+    },
+    {
+      "category": "Starters",
+      "item": "Seekh Kebab",
+      "description": "Minced meat skewers cooked in tandoor",
+      "price_inr": 350,
+      "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "nonveg"
+    },
+    {
+      "category": "Main Course",
+      "item": "Butter Chicken",
+      "description": "Creamy tomato-based chicken curry",
+      "price_inr": 350,
+      "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "nonveg"
+    },
+    {
+      "category": "Main Course",
+      "item": "Paneer Butter Masala",
+      "description": "Paneer in buttery tomato gravy",
+      "price_inr": 320,
+      "image": "https://images.unsplash.com/photo-1633347384820-62f5c6ee5e2a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Main Course",
+      "item": "Veg Biryani",
+      "description": "Fragrant rice with mixed vegetables and spices",
+      "price_inr": 240,
+      "image": "https://images.unsplash.com/photo-1633945274309-2c16c9682a8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Main Course",
+      "item": "Chicken Biryani",
+      "description": "Aromatic basmati rice with chicken and spices",
+      "price_inr": 300,
+      "image": "https://images.unsplash.com/photo-1633945274309-2c16c9682a8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "nonveg"
+    },
+    {
+      "category": "Breads",
+      "item": "Butter Naan",
+      "description": "Soft flatbread with butter",
+      "price_inr": 40,
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Breads",
+      "item": "Garlic Naan",
+      "description": "Naan with garlic flavor",
+      "price_inr": 50,
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Desserts",
+      "item": "Gulab Jamun",
+      "description": "Deep-fried sweet balls soaked in syrup",
+      "price_inr": 90,
+      "image": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Desserts",
+      "item": "Ice Cream",
+      "description": "Assorted flavors",
+      "price_inr": 100,
+      "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Beverages",
+      "item": "Masala Chai",
+      "description": "Spiced Indian tea",
+      "price_inr": 30,
+      "image": "https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Beverages",
+      "item": "Mango Lassi",
+      "description": "Sweet yogurt drink with mango",
+      "price_inr": 70,
+      "image": "https://images.unsplash.com/photo-1603569283847-aa295f0d016a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Snacks",
+      "item": "Samosa",
+      "description": "Fried pastry with spicy potato filling",
+      "price_inr": 20,
+      "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Snacks",
+      "item": "Pani Puri",
+      "description": "Crispy shells filled with flavored water",
+      "price_inr": 40,
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Juice",
+      "item": "Orange Juice",
+      "description": "Freshly squeezed oranges",
+      "price_inr": 60,
+      "image": "https://images.unsplash.com/photo-1603569283847-aa295f0d016a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Egg",
+      "item": "Egg Curry",
+      "description": "Boiled eggs in spicy gravy",
+      "price_inr": 100,
+      "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "nonveg"
+    },
+    {
+      "category": "Pizza",
+      "item": "Margherita",
+      "description": "Classic cheese pizza",
+      "price_inr": 150,
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Burger",
+      "item": "Classic Veg Burger",
+      "description": "Crispy patty with lettuce and sauce",
+      "price_inr": 80,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "veg"
+    },
+    {
+      "category": "Chicken",
+      "item": "Chicken Biryani",
+      "description": "Spiced rice with marinated chicken",
+      "price_inr": 300,
+      "image": "https://images.unsplash.com/photo-1633945274309-2c16c9682a8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      "diet": "nonveg"
+    }
+  ]
